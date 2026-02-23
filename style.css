@@ -1,0 +1,188 @@
+/* === Reset & Basis === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Georgia', serif; color: #333; background: #fff; line-height: 1.7; }
+
+/* === Farben === */
+:root {
+  --gruen: #4a7c59;
+  --gruen-hell: #6a9c78;
+  --beige: #f5f0e8;
+  --dunkel: #2c2c2c;
+}
+
+/* === Navigation === */
+header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(255,255,255,0.97);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: box-shadow 0.3s;
+}
+nav {
+  max-width: 1100px; margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2rem; height: 70px;
+}
+.logo { font-size: 1.4rem; font-weight: bold; color: var(--gruen); text-decoration: none; }
+nav ul { list-style: none; display: flex; gap: 2rem; }
+nav ul a { text-decoration: none; color: #444; font-size: 0.95rem; transition: color 0.2s; }
+nav ul a:hover { color: var(--gruen); }
+.menu-toggle { display: none; background: none; border: none; font-size: 1.6rem; cursor: pointer; color: var(--gruen); }
+
+/* === Hero === */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2d5a3d 0%, #4a7c59 50%, #6a9c78 100%);
+  display: flex; align-items: center; justify-content: center;
+  text-align: center; color: white; padding: 2rem;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: url('bilder/hero.jpg') center/cover no-repeat;
+  opacity: 0.3;
+}
+.hero-content { position: relative; z-index: 1; }
+.hero-content h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1rem; letter-spacing: 1px; }
+.hero-content p { font-size: clamp(1rem, 2.5vw, 1.4rem); margin-bottom: 2rem; opacity: 0.92; }
+.hero-badge {
+  display: inline-block; background: rgba(255,255,255,0.2);
+  border: 2px solid rgba(255,255,255,0.5);
+  padding: 0.4rem 1.2rem; border-radius: 50px;
+  font-size: 0.9rem; margin-bottom: 1.5rem; letter-spacing: 1px;
+}
+
+/* === Buttons === */
+.btn {
+  display: inline-block;
+  background: var(--gruen); color: white;
+  padding: 0.85rem 2.2rem; border-radius: 50px;
+  text-decoration: none; font-size: 1rem;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn:hover { background: var(--gruen-hell); transform: translateY(-2px); }
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--gruen); color: var(--gruen);
+  padding: 0.75rem 2rem; border-radius: 50px;
+  text-decoration: none; font-size: 1rem;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: var(--gruen); color: white; }
+
+/* === Sektionen === */
+section { padding: 5rem 1.5rem; }
+.bg-beige { background: var(--beige); }
+.container { max-width: 1100px; margin: 0 auto; }
+.section-title { font-size: 2.2rem; color: var(--gruen); margin-bottom: 0.5rem; text-align: center; }
+.section-subtitle { text-align: center; color: #777; margin-bottom: 3rem; font-size: 1.05rem; }
+
+/* === Über uns === */
+.ueber-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 3rem; align-items: center; margin-top: 2rem;
+}
+.ueber-text h2 { font-size: 2rem; color: var(--gruen); margin-bottom: 1rem; }
+.ueber-text p { margin-bottom: 1rem; color: #555; }
+.ueber-bild img { width: 100%; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+
+/* === Angebote === */
+.angebote-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem; margin-top: 2rem;
+}
+.angebot-karte {
+  background: white; border-radius: 12px;
+  padding: 2rem; text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.angebot-karte:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+.angebot-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+.angebot-karte h3 { color: var(--gruen); margin-bottom: 0.75rem; font-size: 1.2rem; }
+.angebot-karte p { color: #666; font-size: 0.95rem; }
+.angebot-preis {
+  margin-top: 1rem; font-size: 1.3rem; font-weight: bold;
+  color: var(--gruen);
+}
+.angebot-preis span { font-size: 0.85rem; font-weight: normal; color: #888; }
+
+/* === Tagesablauf === */
+.ablauf-liste { max-width: 700px; margin: 2rem auto 0; }
+.ablauf-item {
+  display: flex; gap: 1.5rem; align-items: flex-start;
+  padding: 1.2rem 0; border-bottom: 1px solid #eee;
+}
+.ablauf-item:last-child { border-bottom: none; }
+.ablauf-zeit {
+  min-width: 110px; font-weight: bold;
+  color: var(--gruen); font-size: 0.95rem;
+}
+.ablauf-item p { color: #555; }
+
+/* === Galerie === */
+.galerie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem; margin-top: 2rem;
+}
+.galerie-grid img {
+  width: 100%; height: 220px;
+  object-fit: cover; border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.galerie-grid img:hover { transform: scale(1.03); box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+
+/* === Voraussetzungen === */
+.voraus-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem; margin-top: 2rem;
+}
+.voraus-karte {
+  background: white; border-left: 4px solid var(--gruen);
+  padding: 1.5rem; border-radius: 0 8px 8px 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.voraus-karte h4 { color: var(--gruen); margin-bottom: 0.5rem; }
+.voraus-karte p { color: #666; font-size: 0.92rem; }
+
+/* === Kontakt === */
+.kontakt-box {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 3rem; margin-top: 2rem;
+}
+.kontakt-info p { margin-bottom: 0.6rem; color: #555; }
+.kontakt-info a { color: var(--gruen); text-decoration: none; }
+.kontakt-formular { display: flex; flex-direction: column; gap: 1rem; }
+.kontakt-formular input,
+.kontakt-formular textarea {
+  padding: 0.85rem 1rem; border: 1px solid #ddd;
+  border-radius: 8px; font-family: inherit; font-size: 1rem;
+  transition: border-color 0.2s;
+}
+.kontakt-formular input:focus,
+.kontakt-formular textarea:focus { outline: none; border-color: var(--gruen); }
+
+/* === Footer === */
+footer {
+  background: var(--dunkel); color: #aaa;
+  text-align: center; padding: 2rem 1rem; font-size: 0.9rem;
+}
+footer a { color: #ccc; text-decoration: none; }
+
+/* === Mobile === */
+@media (max-width: 768px) {
+  .menu-toggle { display: block; }
+  nav ul {
+    display: none; flex-direction: column; gap: 0;
+    position: absolute; top: 70px; left: 0; right: 0;
+    background: white; padding: 1rem 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  nav ul.open { display: flex; }
+  nav ul li a { display: block; padding: 0.75rem 2rem; }
+  .ueber-grid { grid-template-columns: 1fr; }
+  .kontakt-box { grid-template-columns: 1fr; }
+}

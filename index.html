@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hundehort im Güetli – Sonja Fuchs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header id="header">
+    <nav>
+      <a href="#home" class="logo">Hundehort im Güetli</a>
+      <button class="menu-toggle" onclick="toggleMenu()">&#9776;</button>
+      <ul id="nav-menu">
+        <li><a href="#ueber-uns" onclick="closeMenu()">Über uns</a></li>
+        <li><a href="#angebote" onclick="closeMenu()">Angebote & Preise</a></li>
+        <li><a href="#tagesablauf" onclick="closeMenu()">Tagesablauf</a></li>
+        <li><a href="#galerie" onclick="closeMenu()">Galerie</a></li>
+        <li><a href="#kontakt" onclick="closeMenu()">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">Liebevolle Hundebetreuung in der Natur</div>
+      <h1>Hundehort im Güetli</h1>
+      <p>Ihr Hund ist bei uns in guten Händen – mit viel Auslauf, Herz und Erfahrung</p>
+      <a href="#angebote" class="btn">Angebote entdecken</a>
+    </div>
+  </section>
+
+  <!-- Über uns -->
+  <section id="ueber-uns" class="bg-beige">
+    <div class="container">
+      <div class="ueber-grid">
+        <div class="ueber-text">
+          <h2>Herzlich willkommen!</h2>
+          <p>Ich bin Sonja Fuchs – leidenschaftliche Hundeliebhaberin und Border Collie Züchterin. Neben meiner Hundezucht <em>"of Dream Farry"</em> betreue ich im Hundehort im Güetli Hunde mit Herz, Erfahrung und viel Liebe zur Natur.</p>
+          <p>Bei mir verbringen Hunde ihren Tag in einer familiären Umgebung – in kleinen Gruppen, mit Struktur, Auslauf und individueller Aufmerksamkeit. Kein Zwinger, kein Lärm – einfach ein schöner Tag für Ihren Hund.</p>
+          <p>Meine jahrelange Erfahrung mit verschiedensten Hunderassen gibt Ihnen die Gewissheit, dass Ihr Liebling gut aufgehoben ist.</p>
+          <a href="#kontakt" class="btn-outline" style="margin-top:1rem">Kennenlernen vereinbaren</a>
+        </div>
+        <div class="ueber-bild">
+          <img src="bilder/sonja.jpg" alt="Sonja Fuchs mit Hunden" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Angebote & Preise -->
+  <section id="angebote">
+    <div class="container">
+      <h2 class="section-title">Angebote & Preise</h2>
+      <p class="section-subtitle">Flexible Betreuung – angepasst an Ihren Alltag</p>
+      <div class="angebote-grid">
+
+        <div class="angebot-karte">
+          <div class="angebot-icon">&#9728;&#65039;</div>
+          <h3>Ganztagesbetreuung</h3>
+          <p>Ihr Hund wird den ganzen Tag liebevoll betreut – mit Spaziergängen, Spiel und Ruhephasen.</p>
+          <div class="angebot-preis">CHF 45.– <span>/ Tag</span></div>
+        </div>
+
+        <div class="angebot-karte">
+          <div class="angebot-icon">&#127774;</div>
+          <h3>Halbtagsbetreuung</h3>
+          <p>Ideal für kürzere Abwesenheiten – Morgen oder Nachmittag, je nach Bedarf.</p>
+          <div class="angebot-preis">CHF 28.– <span>/ Halbtag</span></div>
+        </div>
+
+        <div class="angebot-karte">
+          <div class="angebot-icon">&#128336;</div>
+          <h3>Monatsabo</h3>
+          <p>Regelmässige Betreuung zum vergünstigten Preis – ideal für Berufstätige.</p>
+          <div class="angebot-preis">CHF 750.– <span>/ Monat (5 Tage)</span></div>
+        </div>
+
+        <div class="angebot-karte">
+          <div class="angebot-icon">&#127968;</div>
+          <h3>Übernachtung</h3>
+          <p>Ihr Hund übernachtet bei uns – in vertrauter Umgebung statt im Tierhotel.</p>
+          <div class="angebot-preis">CHF 60.– <span>/ Nacht</span></div>
+        </div>
+
+      </div>
+      <p style="text-align:center; margin-top:2rem; color:#888; font-size:0.9rem;">Alle Preise inkl. Fütterung nach Ihren Angaben. Erstes Schnuppern kostenlos.</p>
+    </div>
+  </section>
+
+  <!-- Tagesablauf -->
+  <section id="tagesablauf" class="bg-beige">
+    <div class="container">
+      <h2 class="section-title">Tagesablauf</h2>
+      <p class="section-subtitle">Struktur und Geborgenheit für Ihren Vierbeiner</p>
+      <div class="ablauf-liste">
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">07:00 – 08:30</span>
+          <p><strong>Ankommen & Begrüssung</strong><br>Die Hunde kommen an, begrüssen sich und haben Zeit zum freien Spielen im Garten.</p>
+        </div>
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">09:00 – 10:30</span>
+          <p><strong>Morgenspaziergang</strong><br>Gemeinsamer Spaziergang in der Natur – Wälder, Felder und frische Luft.</p>
+        </div>
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">11:00 – 12:00</span>
+          <p><strong>Spiel & Beschäftigung</strong><br>Nasenarbeit, Spiel und soziale Interaktion in der Gruppe.</p>
+        </div>
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">12:00 – 14:00</span>
+          <p><strong>Mittagsruhe & Fütterung</strong><br>Ruhige Phase – die Hunde entspannen, schlafen und werden nach Absprache gefüttert.</p>
+        </div>
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">14:00 – 16:00</span>
+          <p><strong>Nachmittagsspaziergang</strong><br>Zweiter Ausgang – je nach Wetter und Energie der Gruppe.</p>
+        </div>
+        <div class="ablauf-item">
+          <span class="ablauf-zeit">16:00 – 17:30</span>
+          <p><strong>Freies Spielen & Abholung</strong><br>Entspanntes Ausklingen des Tages bis zur Abholung durch die Besitzer.</p>
+        </div>
+      </div>
+
+      <div class="voraus-grid" style="margin-top:3rem">
+        <div class="voraus-karte">
+          <h4>&#128054; Sozialverträglichkeit</h4>
+          <p>Ihr Hund muss mit anderen Hunden verträglich sein. Ein Kennenlernen vorab ist Pflicht.</p>
+        </div>
+        <div class="voraus-karte">
+          <h4>&#128137; Impfschutz</h4>
+          <p>Gültiger Impfausweis (Staupe, Parvo, Hepatitis, Tollwut) und aktuelle Entwurmung.</p>
+        </div>
+        <div class="voraus-karte">
+          <h4>&#128196; Haftpflicht</h4>
+          <p>Eine Hundehaftpflichtversicherung ist Voraussetzung für die Aufnahme.</p>
+        </div>
+        <div class="voraus-karte">
+          <h4>&#127807; Probetag</h4>
+          <p>Jeder Hund startet mit einem kostenlosen Probetag – für Mensch und Tier.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie -->
+  <section id="galerie">
+    <div class="container">
+      <h2 class="section-title">Galerie</h2>
+      <p class="section-subtitle">Einblicke in den Hundehort-Alltag</p>
+      <div class="galerie-grid" id="galerie-container">
+        <!-- Bilder hier einfügen -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="bg-beige">
+    <div class="container">
+      <h2 class="section-title">Kontakt</h2>
+      <p class="section-subtitle">Fragen? Melden Sie sich – wir freuen uns auf Ihren Hund!</p>
+      <div class="kontakt-box">
+        <div class="kontakt-info">
+          <p><strong>Sonja Fuchs</strong></p>
+          <p>Hundehort im Güetli</p>
+          <p>Schweiz</p>
+          <br>
+          <p>&#128231; <a href="mailto:info@ofdreamfarry.ch">info@ofdreamfarry.ch</a></p>
+          <p>&#127758; <a href="https://ofdreamfarry.ch" target="_blank">ofdreamfarry.ch</a></p>
+          <br>
+          <p style="color:#888; font-size:0.9rem;">Wir antworten innerhalb von 24 Stunden.</p>
+        </div>
+        <form class="kontakt-formular" onsubmit="return false;">
+          <input type="text" placeholder="Ihr Name" required>
+          <input type="email" placeholder="Ihre E-Mail" required>
+          <input type="text" placeholder="Name & Rasse Ihres Hundes">
+          <textarea placeholder="Ihre Nachricht (gewünschte Betreuungszeiten, Fragen...)" rows="5" required></textarea>
+          <button type="submit" class="btn">Nachricht senden</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Hundehort im Güetli – Sonja Fuchs | <a href="https://ofdreamfarry.ch">ofdreamfarry.ch</a></p>
+  </footer>
+
+  <script>
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('nav-menu').classList.remove('open');
+    }
+
+    // Galerie – Bilder hier eintragen
+    const galeriebilder = [
+      // "bilder/foto1.jpg",
+      // "bilder/foto2.jpg"
+    ];
+    if (galeriebilder.length > 0) {
+      document.getElementById('galerie-container').innerHTML =
+        galeriebilder.map(b => `<img src="${b}" alt="Hundehort">`).join('');
+    } else {
+      document.getElementById('galerie-container').innerHTML =
+        '<p style="text-align:center;color:#888;grid-column:1/-1">Bilder folgen bald!</p>';
+    }
+  </script>
+
+</body>
+</html>
